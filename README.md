@@ -8,7 +8,7 @@ The business has an overall profit margin of 13%. The analysis found a clear pat
 
 Discounting is treated as a possible contributing factor, not a proven cause.
 
-**Live dashboard:** [View on Tableau Public](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)
+**Live dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/nobuhle.moloi/viz/DiscountProfitabilityAnalysis_17948395838370/CategoryInspection)
 
 ![Dashboard](dashboard.png)
 
@@ -20,7 +20,7 @@ This was an independent project, built from my own idea on Tableau's Sample Supe
 
 ## Dataset
 
-Sample Superstore (Orders), a transactional dataset containing:
+[Sample Superstore (Orders)](https://public.tableau.com/app/sample-data/sample_-_superstore.xls), a transactional dataset containing:
 
 - Order and shipping information
 - Customer and geographical details
