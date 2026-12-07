@@ -10,7 +10,7 @@ Discounting is treated as a possible contributing factor, not a proven cause.
 
 **Live dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/nobuhle.moloi/viz/DiscountProfitabilityAnalysis_17948395838370/CategoryInspection)
 
-![Dashboard](dashboard.png)
+![Dashboard](https://github.com/NobuhleMoloi/discount_profitability_analysis/blob/main/Dashboard.png)
 
 ## Project Context
 
