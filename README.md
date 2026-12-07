@@ -57,10 +57,12 @@ The Current Profit and Current Margin cards use `FIXED` calculations, so they sh
 ## Key Insights
 
 **1. Higher discounts go with lower profit margins.**
+![Chart](https://github.com/NobuhleMoloi/discount_profitability_analysis/blob/main/As%20Discount%20Rises%2C%20Margin%20Falls%20Chart.png)
 
 Orders with a 0-5% discount earn a profit margin of about 30%. The profit margin falls in every higher discount band, reaching about -10% in the 20-30% band and about -48% above 30%. This points to heavy discounting as a possible contributor to weak profitability.
 
 **2. Furniture has the lowest profit margin of the three categories.**
+![Chart](https://github.com/NobuhleMoloi/discount_profitability_analysis/blob/main/The%20Discount%20Impact%20by%20Category%20Chart.png)
 
 | Category | Average Discount | Profit Margin |
 |---|---:|---:|
@@ -71,6 +73,7 @@ Orders with a 0-5% discount earn a profit margin of about 30%. The profit margin
 Furniture's average discount is only slightly higher than Office Supplies' (17% vs 16%), but its profit margin is far lower (3% vs 17%). So discounting alone does not explain Furniture's weak margin. Technology earns the same profit margin as Office Supplies with the lowest average discount.
 
 **3. Some states have negative profit margins.**
+![Chart](https://github.com/NobuhleMoloi/discount_profitability_analysis/blob/main/The%20State%20Map.png)
 
 | State | Profit Margin |
 |---|---:|
